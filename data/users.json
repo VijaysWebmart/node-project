@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1785755705177",
+    "name": "Alice Developer",
+    "email": "alice@example.com",
+    "password": "$2a$10$UGqWDJ41xHrUqrUt3ChPXemcWCbs2njtwlbNlV10GD6w.LlYruuDm",
+    "createdAt": "2026-08-03T11:15:05.178Z"
+  },
+  {
+    "id": "1785755975595",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "password": "$2a$10$L7eCwV3YWAQ/MLny.op9nuTpuwaXPyLvZVCNK89GtZuXQ6D7Wf74O",
+    "createdAt": "2026-08-03T11:19:35.597Z"
+  }
+]
